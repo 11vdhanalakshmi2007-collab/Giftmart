@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhana Gift Marketplace - Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #fff7fb;
+            color: #333;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            background: linear-gradient(90deg, #ff416c, #8e44ad, #4776e6);
+            padding: 18px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        nav h2 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffe66d;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 450px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    rgba(255, 105, 180, 0.25),
+                    rgba(138, 43, 226, 0.25)
+                ),
+                linear-gradient(135deg, #ffd6e8, #d9c2ff, #b8f1ff);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #7b2cbf;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .shop-btn {
+            padding: 14px 35px;
+            border: none;
+            border-radius: 30px;
+
+            background: linear-gradient(
+                90deg,
+                #ff416c,
+                #8e44ad
+            );
+
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .shop-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* CATEGORY */
+
+        .categories {
+            padding: 55px 30px;
+            text-align: center;
+        }
+
+        .categories h2 {
+            color: #8e44ad;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 210px;
+            padding: 30px 15px;
+            border-radius: 20px;
+            color: white;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card .emoji {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 19px;
+        }
+
+        .card:nth-child(1) {
+            background: linear-gradient(135deg, #ff6b6b, #ff9f43);
+        }
+
+        .card:nth-child(2) {
+            background: linear-gradient(135deg, #ff4d8d, #c44569);
+        }
+
+        .card:nth-child(3) {
+            background: linear-gradient(135deg, #5f27cd, #54a0ff);
+        }
+
+        .card:nth-child(4) {
+            background: linear-gradient(135deg, #00b894, #00cec9);
+        }
+
+        /* OFFER */
+
+        .offer {
+            margin: 20px 40px 50px;
+            padding: 40px;
+            text-align: center;
+            border-radius: 20px;
+
+            background: linear-gradient(
+                90deg,
+                #ff9a9e,
+                #fad0c4,
+                #a18cd1
+            );
+        }
+
+        .offer h2 {
+            color: #6a1b9a;
+            margin-bottom: 10px;
+        }
+
+        .offer p {
+            font-size: 18px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #4a148c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+        <h2>🎁 Dhana Gift Marketplace</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div>
+            <h1>Find the Perfect Gift 🎁</h1>
+
+            <p>
+                Beautiful gifts for every special moment.
+            </p>
+
+            <button class="shop-btn">
+                Shop Now
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section class="categories">
+
+        <h2>Explore Gift Categories</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="emoji">🎂</div>
+                <h3>Birthday Gifts</h3>
+            </div>
+
+            <div class="card">
+                <div class="emoji">💝</div>
+                <h3>Anniversary Gifts</h3>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🎉</div>
+                <h3>Festival Gifts</h3>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🎁</div>
+                <h3>Personalized Gifts</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OFFER -->
+
+    <section class="offer">
+
+        <h2>✨ Special Offers ✨</h2>
+
+        <p>
+            Make every occasion memorable with Dhana Gift Marketplace!
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 Dhana Gift Marketplace | All Rights Reserved</p>
+    </footer>
+
+</body>
+  </html>
