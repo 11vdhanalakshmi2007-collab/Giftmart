@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhana Gift Marketplace - Register</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px;
+
+            background:
+                radial-gradient(circle at top left, #ffd166, transparent 30%),
+                radial-gradient(circle at bottom right, #ff6bcb, transparent 30%),
+                linear-gradient(135deg, #6a11cb, #2575fc);
+        }
+
+        .register-box {
+            width: 430px;
+
+            background: white;
+
+            padding: 35px 40px;
+
+            border-radius: 25px;
+
+            text-align: center;
+
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo {
+            width: 75px;
+            height: 75px;
+
+            margin: 0 auto 15px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 50%;
+
+            background: linear-gradient(
+                135deg,
+                #ff416c,
+                #8e44ad
+            );
+
+            font-size: 38px;
+        }
+
+        h1 {
+            font-size: 26px;
+            margin-bottom: 8px;
+
+            background: linear-gradient(
+                90deg,
+                #ff416c,
+                #8e44ad,
+                #2575fc
+            );
+
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h2 {
+            color: #6a1b9a;
+            margin-bottom: 20px;
+        }
+
+        form {
+            text-align: left;
+        }
+
+        label {
+            display: block;
+
+            margin-top: 13px;
+            margin-bottom: 6px;
+
+            color: #6a1b9a;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+
+            padding: 12px;
+
+            border: 2px solid #eadcf8;
+
+            border-radius: 10px;
+
+            outline: none;
+
+            font-size: 14px;
+        }
+
+        input:focus {
+            border-color: #ff416c;
+
+            box-shadow: 0 0 7px rgba(255, 65, 108, 0.2);
+        }
+
+        button {
+            width: 100%;
+
+            margin-top: 25px;
+
+            padding: 14px;
+
+            border: none;
+
+            border-radius: 12px;
+
+            background: linear-gradient(
+                90deg,
+                #ff416c,
+                #ff4b2b,
+                #8e44ad
+            );
+
+            color: white;
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.02);
+        }
+
+        .login-text {
+            margin-top: 20px;
+
+            color: #666;
+        }
+
+        .login-text a {
+            color: #8e44ad;
+
+            text-decoration: none;
+
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="register-box">
+
+        <div class="logo">🎁</div>
+
+        <h1>Dhana Gift Marketplace</h1>
+
+        <h2>Create Account</h2>
+
+        <form>
+
+            <label>Full Name</label>
+
+            <input
+                type="text"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label>Phone Number</label>
+
+            <input
+                type="tel"
+                placeholder="Enter your phone number"
+                required
+            >
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                placeholder="Create a password"
+                required
+            >
+
+            <label>Confirm Password</label>
+
+            <input
+                type="password"
+                placeholder="Confirm your password"
+                required
+            >
+
+            <button type="submit">
+                CREATE ACCOUNT
+            </button>
+
+        </form>
+
+        <p class="login-text">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
